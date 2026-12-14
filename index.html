@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>晨昏之战 · Windows 试玩版</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;
+      color:#fff4d9;background:radial-gradient(ellipse at 18% 10%,#1c4551,transparent 55%),
+      radial-gradient(ellipse at 95% 100%,#452337,transparent 55%),#0a121c;
+      font:16px/1.8 "Microsoft YaHei","PingFang SC",sans-serif}
+    main{width:min(600px,92%);padding:52px 0;text-align:center}
+    .ornament{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:18px}
+    .ornament:before,.ornament:after{content:"";height:1px;width:95px;background:linear-gradient(90deg,transparent,#7bccde)}
+    .ornament:after{transform:scaleX(-1);background:linear-gradient(90deg,transparent,#e59076)}
+    i{display:block;width:13px;height:13px;transform:rotate(45deg);background:#6bcadd;box-shadow:0 0 18px #62c4db77}
+    i+i{background:#f69372;box-shadow:0 0 18px #fd936878}
+    h1{font-family:"STSong","SimSun",serif;font-size:clamp(40px,10vw,76px);letter-spacing:.1em;padding-left:.1em;margin:0;line-height:1.45}
+    p{margin:6px 0 28px;color:#e7ddc6;letter-spacing:.09em}
+    a{display:inline-block;text-decoration:none;color:#1c2634;background:linear-gradient(#ffdfa3,#eab971);padding:14px 36px;
+      border-radius:6px;font-weight:bold;font-size:18px;box-shadow:0 10px 40px #030a1340;outline-offset:5px}
+    a:hover,a:focus-visible{background:#ffdf9e}
+    small{display:block;margin-top:11px;color:#bfcdd9;font-size:14px}
+    section{margin:35px auto 0;max-width:470px;text-align:left;border-top:1px solid #ffffff32;padding-top:20px;color:#d3e1ec}
+    ol{padding-left:1.55em;margin:6px 0}
+    li{padding:3px 0 3px 5px}li::marker,strong{color:#f5ce8e}code{color:white;font-size:15px}
+    details{margin-top:12px;color:#b7c8d3;font-size:13px;overflow-wrap:anywhere}
+    summary{cursor:pointer}
+    @media(max-width:480px){main{padding:28px 8px}a{padding:13px 24px}p{font-size:14px}section{font-size:15px}}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="ornament" aria-hidden="true"><i></i><i></i></div>
+    <h1>晨昏之战</h1>
+    <p>六角格回合制战棋 · 单人对战电脑</p>
+    <a href="DawnTwilight-0.11.1-win64.zip" download>下载 Windows 试玩版 ↓</a>
+    <small>v0.11.1　·　64 位　·　ZIP 约 60 MB</small>
+    <section>
+      <strong>开始游戏</strong>
+      <ol>
+        <li>在 Windows 电脑上完整解压下载的压缩包。</li>
+        <li>打开文件夹，双击 <code>DawnTwilight.exe</code> 即可离线游玩。</li>
+        <li>第一次游玩可按 F1 打开战场手册，选择新手演练。</li>
+      </ol>
+      <details><summary>文件校验值（SHA-256）</summary>69108f78065efc6aafa40d470f52c3d70b5ceb2ac579f37ad4a8f0872e9f04da</details>
+    </section>
+  </main>
+</body>
+</html>
